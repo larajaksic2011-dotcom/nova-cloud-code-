@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://larajaksic2011-dotcom.github.io/nova-cloud-code-/sitemap.xml
