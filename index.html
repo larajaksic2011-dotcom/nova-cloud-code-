@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e1b">
+  <meta name="description" content="A friendly, visual first step into software engineering. Learn how to learn with NovaCloud Code.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NovaCloud Code">
+  <meta property="og:title" content="NovaCloud Code — Learn one idea at a time">
+  <meta property="og:description" content="A friendly, visual first step into software engineering. Learn how to learn with NovaCloud Code.">
+  <meta property="og:url" content="https://larajaksic2011-dotcom.github.io/nova-cloud-code-/">
+  <link rel="canonical" href="https://larajaksic2011-dotcom.github.io/nova-cloud-code-/">
+  <title>NovaCloud Code — Learn one idea at a time</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="NovaCloud Code home"><span class="brand-icon">{ }</span>nova<span>cloud</span><i>.code</i></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#start">Start here</a><a href="#basics">Code basics</a><a href="#learn">How to learn</a><a href="#practice">Practice lab</a><a href="#careers">Tech careers</a><a href="#reading">Reading room</a>
+      <a class="nav-button" href="#playground">Try a tiny lesson <b>↗</b></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="green-dot"></span> YOUR FIRST STEP INTO SOFTWARE</div>
+        <h1>You don't need to be a genius.<br><em>You need a way to learn.</em></h1>
+        <p>Software engineering can feel like a whole new language. We'll make it feel like one small, understandable idea at a time.</p>
+        <div class="hero-actions"><a class="button" href="#start">Start with the basics <b>→</b></a><a class="text-link" href="#how-code-works">See how code works <b>↓</b></a></div>
+        <div class="hero-note">✦ &nbsp;No experience needed. Just curiosity.</div>
+      </div>
+      <div class="hero-art" aria-label="A code example showing a greeting">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="float float-top"><span class="green-dot"></span> one idea at a time</div>
+        <div class="code-window">
+          <div class="window-head"><span></span><span></span><span></span><label>your-first-program.js</label></div>
+          <div class="code-lines"><div><small>1</small><b class="purple">const</b> <b class="blue">message</b> = <b class="green">"Hello, world!"</b>;</div>
+            <div><small>2</small><b class="purple">show</b>(message);</div><div class="space"></div>
+            <div class="terminal-label">● &nbsp;RESULT</div><div class="terminal-output">Hello, world!<span>▍</span></div></div>
+        </div>
+        <div class="float float-bottom">idea <b>→</b> instructions <b>→</b> result</div>
+        <span class="spark">✳</span>
+      </div>
+      <a class="scroll-hint" href="#start">— &nbsp;SCROLL TO BEGIN</a>
+    </section>
+
+    <section class="career-section" id="careers" tabindex="-1">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow"><span class="number">YOUR CAREER OPTIONS</span> FIND YOUR DIRECTION</div>
+          <h2>Which part of tech <em>interests you?</em></h2>
+          <p>There are many ways to work in technology. Explore these common paths, see what people do, and get a beginner-friendly first step.</p>
+          <button type="button" class="career-quiz-link" id="career-quiz-open">Not sure yet? Take the 3-question career quiz →</button>
+        </div>
+        <div class="career-filters" aria-label="Filter tech career paths">
+          <button type="button" class="career-filter is-active" data-career-filter="all" aria-pressed="true">All paths</button>
+          <button type="button" class="career-filter" data-career-filter="frontend" aria-pressed="false">Front-end</button>
+          <button type="button" class="career-filter" data-career-filter="backend" aria-pressed="false">Back-end</button>
+          <button type="button" class="career-filter" data-career-filter="fullstack" aria-pressed="false">Full-stack</button>
+          <button type="button" class="career-filter" data-career-filter="cloud" aria-pressed="false">Cloud &amp; DevOps</button>
+          <button type="button" class="career-filter" data-career-filter="data" aria-pressed="false">Data &amp; AI</button>
+          <button type="button" class="career-filter" data-career-filter="apps" aria-pressed="false">Apps &amp; games</button>
+          <button type="button" class="career-filter" data-career-filter="security" aria-pressed="false">Security</button>
+          <button type="button" class="career-filter" data-career-filter="testing" aria-pressed="false">Testing</button>
+        </div>
+        <p class="career-status" id="career-status" role="status">Showing all paths. Select an area to explore related roles.</p>
+        <div class="career-grid">
+          <article class="career-card" data-tags="frontend fullstack"><div class="career-icon career-purple">&lt;/&gt;</div><span class="career-label">BUILD WHAT PEOPLE SEE</span><h3>Front-end developer</h3><p>Build the parts of websites and apps people see and interact with.</p><div class="career-first"><b>Try first</b><span>Make a personal page with HTML, CSS, and a button.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Front-end developers turn designs and product needs into working interfaces in a browser. They use HTML for structure, CSS for presentation, and JavaScript for interaction. They also think about accessibility, loading speed, and how a page works on phones as well as computers.</p><p>On a team, they work with designers, product people, and back-end developers. A good beginner project is a small information page with a clear heading, readable paragraphs, and a button that responds. Learn the web basics first, then improve the page in small steps.</p></details><button class="role-learn" data-topic="html">Explore HTML basics <span>↗</span></button></article>
+          <article class="career-card" data-tags="backend fullstack cloud"><div class="career-icon career-blue">{ API }</div><span class="career-label">BUILD BEHIND THE SCENES</span><h3>Back-end developer</h3><p>Build the server-side rules and services that support apps and websites.</p><div class="career-first"><b>Try first</b><span>Write a small program that saves and finds a list of items.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Back-end developers write the logic and services a website or app uses behind the scenes. Their work may receive a request, check the data, apply a rule, and send back a useful response. They often work with databases, APIs, user accounts, and application security.</p><p>Start by learning variables, conditions, functions, and one beginner language. Then make a small program that stores a list and can add or find an item. Real back-end projects also need careful handling of data, errors, and access permissions.</p></details><button class="role-learn" data-topic="python">Explore Python basics <span>↗</span></button></article>
+          <article class="career-card" data-tags="frontend backend fullstack"><div class="career-icon career-green">↔</div><span class="career-label">CONNECT BOTH SIDES</span><h3>Full-stack developer</h3><p>Work across the visible interface and the systems behind it.</p><div class="career-first"><b>Try first</b><span>Build a simple notes page, then consider where notes could be saved.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Full-stack developers work on both the front end and back end of a product. That can mean building a page, connecting it to a service, and checking how information is stored. The role needs a broad understanding of how parts fit together; people often build depth in one area over time.</p><p>A useful learning project is a notes page: first show notes in the browser, then learn how a server could save them. Do not try to master every framework at once. Learn the fundamentals of the browser and programming, then add one new layer when the project needs it.</p></details><button class="role-learn" data-topic="web">Explore web basics <span>↗</span></button></article>
+          <article class="career-card" data-tags="cloud devops backend"><div class="career-icon career-blue">☁</div><span class="career-label">RUN SOFTWARE RELIABLY</span><h3>Cloud engineer</h3><p>Help run apps and services using online computing infrastructure.</p><div class="career-first"><b>Try first</b><span>Learn what files, servers, and networks do before cloud tools.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Cloud engineers help teams use computing resources provided over a network. They work with servers, storage, permissions, networking, and monitoring so software can be available when people need it. The exact tools depend on an employer and cloud provider.</p><p>New learners benefit from understanding files, operating systems, networks, and basic command-line use before choosing cloud products. A first project can be a static website deployed using a beginner tutorial. Never publish private information or credentials in a public project.</p></details><button class="role-learn" data-topic="coding">Explore coding basics <span>↗</span></button></article>
+          <article class="career-card" data-tags="cloud devops"><div class="career-icon career-purple">⚙</div><span class="career-label">AUTOMATE DELIVERY</span><h3>DevOps engineer</h3><p>Help teams build, test, release, and operate software smoothly.</p><div class="career-first"><b>Try first</b><span>Practice a simple repeatable workflow and learn command-line basics.</span></div><details class="career-reading"><summary>Read about this career</summary><p>DevOps is a set of practices that helps software teams work together to build, release, and operate applications. DevOps engineers may automate repetitive tasks, help manage deployment pipelines, and improve monitoring and reliability. Communication and careful documentation matter alongside technical skills.</p><p>Start with how files, programs, and command-line tools work. Later, learn version control, automated tests, and deployment concepts. It is not necessary to start by buying cloud services; a local project can teach the first workflow safely.</p></details><button class="role-learn" data-topic="python">Explore Python basics <span>↗</span></button></article>
+          <article class="career-card" data-tags="data ai"><div class="career-icon career-yellow">▥</div><span class="career-label">FIND PATTERNS IN INFORMATION</span><h3>Data analyst</h3><p>Organize data and use charts or reports to answer useful questions.</p><div class="career-first"><b>Try first</b><span>Track a small set of data and make a chart that explains it.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Data analysts use information to answer questions and help people make decisions. They clean and organize data, look for patterns, and communicate what they found with reports or charts. The most important first step is asking a clear question and checking whether the data can answer it.</p><p>Beginners can collect a small, non-sensitive dataset—such as daily weather observations—and make a simple chart. Learn spreadsheets, basic statistics, and then a language such as Python or SQL as your goals grow. Treat results carefully: a pattern is not automatically proof of a cause.</p></details><button class="role-learn" data-topic="values">Explore data basics <span>↗</span></button></article>
+          <article class="career-card" data-tags="data ai"><div class="career-icon career-purple">✳</div><span class="career-label">TEACH COMPUTERS FROM DATA</span><h3>AI / machine learning engineer</h3><p>Build software that learns patterns from examples and data.</p><div class="career-first"><b>Try first</b><span>Start with Python, basic data skills, and the math behind examples.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Machine-learning engineers build and maintain systems that use examples and data to make predictions or generate outputs. The work includes preparing data, testing how a model performs, and checking how it behaves in a real product. It requires programming as well as an understanding of the data and the problem being solved.</p><p>Start with programming fundamentals and small data exercises. Learn basic statistics and evaluate results with examples the model has not seen before. Responsible work also considers privacy, fairness, and what happens when predictions are wrong. You do not need to start by training a large model.</p></details><button class="role-learn" data-topic="python">Explore Python basics <span>↗</span></button></article>
+          <article class="career-card" data-tags="security backend"><div class="career-icon career-green">⌕</div><span class="career-label">HELP KEEP SYSTEMS SAFE</span><h3>Cybersecurity professional</h3><p>Help protect computers, accounts, networks, and information.</p><div class="career-first"><b>Try first</b><span>Learn networking and safe, authorized security fundamentals.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Cybersecurity professionals help prevent, notice, and respond to security problems. Roles vary: some focus on secure software, others on monitoring systems, protecting accounts, or responding to incidents. They need a strong foundation in computers, networks, and careful communication.</p><p>Learn only in systems you own or have explicit permission to test. Begin with account safety, networking fundamentals, and how to read logs and error messages. Responsible security work protects people and data; never probe a real system without authorization.</p></details><button class="role-learn" data-topic="debugging">Explore problem-solving <span>↗</span></button></article>
+          <article class="career-card" data-tags="testing frontend backend"><div class="career-icon career-yellow">✓</div><span class="career-label">CHECK THAT SOFTWARE WORKS</span><h3>QA / test engineer</h3><p>Find problems and help teams check that software behaves as intended.</p><div class="career-first"><b>Try first</b><span>Test a simple page and write clear steps to reproduce a bug.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Quality assurance and test engineers help a team understand whether software works as people expect. They plan checks, try common and unusual inputs, record what happened, and communicate clear steps so a problem can be reproduced. Some testing is manual; some is automated with code.</p><p>Start by testing a page from a user's point of view. Try empty fields, long text, and different screen sizes. Describe the expected and actual behavior, then learn how automated tests can repeat important checks after code changes.</p></details><button class="role-learn" data-topic="debugging">Explore debugging <span>↗</span></button></article>
+          <article class="career-card" data-tags="apps frontend"><div class="career-icon career-blue">▣</div><span class="career-label">MAKE MOBILE EXPERIENCES</span><h3>Mobile app developer</h3><p>Create apps for phones and tablets using mobile platforms and tools.</p><div class="career-first"><b>Try first</b><span>Sketch a useful app screen, then build a small interactive page.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Mobile developers create software for phones and tablets. They think about small screens, touch input, battery use, accessibility, and different device sizes. Some use platform-specific languages and tools; others use frameworks that share code across platforms.</p><p>Before choosing a framework, sketch one screen and decide what the person using it should be able to do. A small web page that responds to a button click is a good first interaction exercise. Later, explore native Android or iOS development with current official beginner resources.</p></details><button class="role-learn" data-topic="javascript">Explore interaction basics <span>↗</span></button></article>
+          <article class="career-card" data-tags="apps frontend"><div class="career-icon career-purple">▶</div><span class="career-label">MAKE PLAYABLE WORLDS</span><h3>Game developer</h3><p>Build game rules, characters, controls, and interactive experiences.</p><div class="career-first"><b>Try first</b><span>Make a tiny number-guessing game and add one rule at a time.</span></div><details class="career-reading"><summary>Read about this career</summary><p>Game developers work on the systems that make a game playable. Depending on the role, they may build gameplay rules, user interfaces, physics, tools, or online features. Game teams often combine programmers with artists, designers, writers, and testers.</p><p>Start with one small rule-based project, such as a number-guessing game. Practice variables, conditions, and functions before adding graphics or a large game engine. Build a tiny finished experience, test it with someone, and improve the part they find confusing.</p></details><button class="role-learn" data-topic="conditions">Explore code decisions <span>↗</span></button></article>
+        </div>
+        <p class="career-note">These are common examples, not a complete list. Job titles and tools vary, and you can explore more than one path before choosing.</p>
+      </div>
+    </section>
+
+    <section class="course-section" id="course" hidden tabindex="-1">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow"><span class="number">YOUR PERSONAL COURSE</span> LEARN IN ORDER</div>
+          <h2 id="course-title">Your beginner learning path</h2>
+          <p id="course-description">Your quiz results will shape an ordered set of beginner lessons. You can explore any lesson and change direction whenever you want.</p>
+        </div>
+        <div class="course-progress"><div class="progress-track"><span id="course-progress-fill"></span></div><div class="progress-caption"><span id="course-progress-text">0 lessons complete</span><span id="course-progress-percent">0%</span></div></div>
+        <div class="course-rewards"><span>✦ <b id="course-xp">0 XP</b></span><span>Complete both activities in a lesson to unlock the next one.</span></div>
+        <ol class="course-modules" id="course-modules"></ol>
+        <p class="course-note">This is a beginner starting path, not a promise of a job or a substitute for project experience. Go at your pace and revisit lessons when you need them.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="start">
+      <div class="section-heading">
+        <div class="eyebrow"><span class="number">01</span> START HERE</div>
+        <h2>First, let's make it <em>make sense.</em></h2>
+        <p>Think of a computer like a very literal helper. It can do amazing things—but only when you give it clear instructions.</p>
+      </div>
+      <div class="concept-grid">
+        <article class="concept featured"><div class="icon purple-icon">{ }</div><small>IN PLAIN WORDS</small><h3>So, what is code?</h3>
+          <p>Code is a set of instructions you write for a computer. Like a recipe tells someone how to bake a cake, code tells a computer how to do a task.</p>
+          <div class="recipe"><div><i>01</i> Follow a recipe <span>🥣</span></div><div><i>02</i> Write clear steps <span>⌨️</span></div><div><i>03</i> Get a result <span>🍰</span></div></div>
+        </article>
+        <article class="concept"><div class="icon blue-icon">⌘</div><small>A USEFUL IDEA</small><h3>What is software engineering?</h3>
+          <p>It's the practice of solving real problems with software—planning, writing code, testing it, and improving it over time.</p>
+          <div class="mini-flow">Plan <b>→</b> Build <b>→</b> Test <b>→</b> Improve</div>
+        </article>
+        <article class="concept"><div class="icon yellow-icon">✳</div><small>GOOD TO KNOW</small><h3>You can start small.</h3>
+          <p>You don't have to learn everything before you build something. Learn one concept, try it, and let your questions guide the next step.</p>
+          <div class="gentle-note">✦ &nbsp;Confusion is a normal part of learning.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="basics-section" id="basics">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow"><span class="number">02</span> THE CODING BASICS</div>
+          <h2>Open a concept. <em>See how it works.</em></h2>
+          <p>These are the building blocks behind many programs. Choose any card for a visual explanation and a small piece of code to read.</p>
+        </div>
+        <div class="basics-grid">
+          <article class="basics-card"><div class="basics-icon icon-code">&lt;/&gt;</div><small>THE BIG PICTURE</small><h3>What is coding?</h3><p>Instructions that help a computer do a task.</p><button class="basics-open" data-topic="coding" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-variable">x = 5</div><small>STORE INFORMATION</small><h3>Variables</h3><p>Named places to keep values you want to use.</p><button class="basics-open" data-topic="variables" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-types">Aa · 42</div><small>DIFFERENT VALUES</small><h3>Text, numbers &amp; more</h3><p>Programs work with different kinds of information.</p><button class="basics-open" data-topic="values" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-operator">3 + 1</div><small>WORK WITH VALUES</small><h3>Operators</h3><p>Symbols for calculating or comparing values.</p><button class="basics-open" data-topic="operators" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-condition">IF ?</div><small>MAKE A CHOICE</small><h3>Conditions</h3><p>Let code choose steps based on whether something is true.</p><button class="basics-open" data-topic="conditions" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-loop">↻ 3</div><small>REPEAT STEPS</small><h3>Loops</h3><p>Repeat an instruction without writing it over and over.</p><button class="basics-open" data-topic="loops" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-function">{ f() }</div><small>REUSE INSTRUCTIONS</small><h3>Functions</h3><p>Give a useful group of steps a name and run it when needed.</p><button class="basics-open" data-topic="functions" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-debug">⌕ ✓</div><small>FIND AND FIX</small><h3>Debugging</h3><p>Investigate errors and improve what the program does.</p><button class="basics-open" data-topic="debugging" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-web">HTML · CSS · JS</div><small>BUILD A WEB PAGE</small><h3>How websites work</h3><p>Structure, style, and interaction work together.</p><button class="basics-open" data-topic="web" aria-haspopup="dialog">See the visual <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-html">&lt;h1&gt;</div><small>WEB STRUCTURE</small><h3>HTML</h3><p>Add headings, paragraphs, links, and other page content.</p><button class="basics-open" data-topic="html" aria-haspopup="dialog">Read the HTML lesson <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-css">#abc</div><small>WEB STYLE</small><h3>CSS</h3><p>Choose how page content looks and fits different screens.</p><button class="basics-open" data-topic="css" aria-haspopup="dialog">Read the CSS lesson <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-js">{ JS }</div><small>WEB INTERACTION</small><h3>JavaScript</h3><p>Make web pages respond to clicks and user input.</p><button class="basics-open" data-topic="javascript" aria-haspopup="dialog">Read the JavaScript lesson <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-java">{ J }</div><small>GENERAL-PURPOSE LANGUAGE</small><h3>Java</h3><p>A different language from JavaScript, used in many kinds of software.</p><button class="basics-open" data-topic="java" aria-haspopup="dialog">Read the Java lesson <span>↗</span></button></article>
+          <article class="basics-card"><div class="basics-icon icon-python">Py</div><small>GENERAL-PURPOSE LANGUAGE</small><h3>Python</h3><p>A readable language used for automation, data, web, and more.</p><button class="basics-open" data-topic="python" aria-haspopup="dialog">Read the Python lesson <span>↗</span></button></article>
+        </div>
+        <p class="basics-footnote">You don't need to memorize all of this now. Learn one idea, try it, and return when you need a refresher.</p>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-code-works">
+      <div class="wrap">
+        <div class="section-heading centered"><div class="eyebrow"><span class="number">03</span> A QUICK VISUAL</div>
+          <h2>Code turns an idea into <em>something real.</em></h2>
+          <p>You give a computer instructions, and it follows them to create a result.</p></div>
+        <div class="flow">
+          <article class="flow-card"><div class="flow-top"><small>01</small><span class="idea-icon">✦</span></div><small>YOUR IDEA</small><h3>“Say hello!”</h3><p>What do you want the computer to do?</p></article>
+          <div class="arrow">→</div>
+          <article class="flow-card flow-code"><div class="flow-top"><small>02</small><span class="code-icon">{ }</span></div><small>YOUR INSTRUCTIONS</small><div class="sample-code"><b class="purple">show</b>(<b class="green">"Hello!"</b>);</div><p>Write steps in a language the computer understands.</p></article>
+          <div class="arrow">→</div>
+          <article class="flow-card"><div class="flow-top"><small>03</small><span class="result-icon">↗</span></div><small>THE RESULT</small><div class="output">● &nbsp;Hello!</div><p>The computer follows your instructions and shows the result.</p></article>
+        </div>
+        <div class="flow-caption">↳ &nbsp;If the result isn't right, adjust your instructions and try again. That's part of coding.</div>
+      </div>
+    </section>
+
+    <section class="learn-section wrap" id="learn">
+      <div><div class="eyebrow"><span class="number">04</span> THE LEARNING LOOP</div>
+        <h2>Learn in a way that <em>sticks.</em></h2>
+        <p class="intro">Reading helps you meet an idea. Doing something with it helps you understand it.</p>
+        <div class="steps">
+          <article><span>1</span><div><h3>Read a little</h3><p>Choose one small idea. You don't need to understand a whole field in one sitting.</p></div></article>
+          <article><span>2</span><div><h3>Try it yourself</h3><p>Change an example, make a tiny project, or explain the idea in your own words.</p></div></article>
+          <article><span>3</span><div><h3>Notice what happens</h3><p>When it works, ask why. When it doesn't, look at the message and test one change.</p></div></article>
+          <article><span>4</span><div><h3>Come back to it</h3><p>A little practice over time beats one marathon session.</p></div></article>
+        </div>
+      </div>
+      <aside class="reminder"><span class="reminder-star">✳</span><small>A GENTLE REMINDER</small><blockquote>“I don't understand this <em>yet.</em>”</blockquote><p>That little word leaves room for practice. Every software engineer has had to learn something new.</p><div>— &nbsp;ONE STEP AT A TIME</div></aside>
+    </section>
+
+    <section class="practice-section" id="practice">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow"><span class="number">05</span> THE BEGINNER PRACTICE LAB</div>
+          <h2>Learn it. Try it. <em>Teach it back.</em></h2>
+          <p>Software skills grow through small, hands-on experiments. Use this simple routine whenever you meet a new idea.</p>
+        </div>
+        <div class="practice-grid">
+          <div class="practice-guide">
+            <article class="practice-card">
+              <span class="practice-step">01 / UNDERSTAND</span>
+              <div><h3>Start with one question</h3><p>What problem does this idea solve? Read a short explanation, then describe it in everyday words before memorizing syntax.</p></div>
+              <span class="practice-icon">?</span>
+            </article>
+            <article class="practice-card">
+              <span class="practice-step">02 / EXPERIMENT</span>
+              <div><h3>Change one small thing</h3><p>Run a working example. Change a word or number, predict what will happen, then run it and compare.</p></div>
+              <span class="practice-icon">↗</span>
+            </article>
+            <article class="practice-card">
+              <span class="practice-step">03 / TEACH IT BACK</span>
+              <div><h3>Explain it simply</h3><p>Imagine teaching a friend who is brand new. Explain what each line does without relying on jargon. If you get stuck, you have a useful question to explore.</p></div>
+              <span class="practice-icon">✦</span>
+            </article>
+            <div class="study-rhythm"><span class="rhythm-icon">◷</span><p><b>A gentle 20-minute session</b><br>5 min read · 10 min try it · 5 min explain what you learned</p></div>
+          </div>
+          <aside class="challenge-card">
+            <div class="challenge-top"><span class="live-dot"></span> QUICK PRACTICE <span class="challenge-level">BEGINNER</span></div>
+            <h3>What will this code show?</h3>
+            <p>Read the value, follow the instruction, and make your best guess.</p>
+            <div class="challenge-code"><span class="code-line-number">1</span><b class="purple">const</b> boxes = <b class="yellow">3</b>;<br><span class="code-line-number">2</span>console.log(boxes + <b class="yellow">1</b>);</div>
+            <div class="answer-label">CHOOSE AN ANSWER</div>
+            <div class="answer-options">
+              <button type="button" class="answer-option" data-answer="2">2</button>
+              <button type="button" class="answer-option" data-answer="4">4</button>
+              <button type="button" class="answer-option" data-answer="boxes + 1">boxes + 1</button>
+            </div>
+            <p class="challenge-feedback" id="challenge-feedback" aria-live="polite">Hint: <code>boxes</code> holds the number 3. What is 3 + 1?</p>
+            <div class="challenge-tip"><b>Why practice this way?</b> Predicting first helps you notice how instructions lead to results.</div>
+          </aside>
+        </div>
+        <div class="roadmap">
+          <div class="roadmap-heading"><span class="eyebrow"><span class="number">A BEGINNER ROADMAP</span></span><p>One possible path—go at your own pace.</p></div>
+          <div class="roadmap-steps">
+            <article><span>01</span><b>Learn the building blocks</b><small>Values, variables, conditions, and functions</small></article>
+            <article><span>02</span><b>Make a simple web page</b><small>Use HTML for structure and CSS for style</small></article>
+            <article><span>03</span><b>Add interaction</b><small>Use JavaScript to respond to people</small></article>
+            <article><span>04</span><b>Build and improve projects</b><small>Practice, test, ask for feedback, repeat</small></article>
+          </div>
+          <p class="roadmap-note">You don't need to learn every tool first. Choose one small project—like a personal page—and learn what you need as you build it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="play-section" id="playground">
+      <div class="wrap"><div class="section-heading"><div class="eyebrow"><span class="number">06</span> YOUR FIRST TINY EXPERIMENT</div>
+        <h2>Change a word. <em>Make it yours.</em></h2><p>This example takes a name and puts it into a greeting. Change the name to see what happens.</p></div>
+        <div class="playground">
+          <div class="editor"><div class="panel-head"><span class="green-dot"></span> hello.js <small>JAVASCRIPT</small></div>
+            <div class="editor-code"><div><small>1</small><b class="purple">const</b> <b class="blue">name</b> = <b class="green">"<span id="code-name">friend</span>"</b>;</div>
+              <div><small>2</small><b class="purple">const</b> <b class="blue">greeting</b> = <b class="green">`Hello, ${name}!`</b>;</div>
+              <div><small>3</small><b class="yellow">console</b>.<b class="blue">log</b>(greeting);</div>
+            </div><div class="explanation">✦ &nbsp;<span><b>In plain English:</b> Save a name, build a greeting with it, then show that greeting.</span></div>
+          </div>
+          <div class="try-panel"><div class="panel-head"><span class="green-dot"></span> TRY IT <small>EDIT THE INPUT</small></div>
+            <label for="name-input">Your name (or any word!)</label><div class="input-row"><input id="name-input" value="friend" maxlength="24"><button id="run-button">▶ &nbsp;Run</button></div>
+            <div class="result-label">OUTPUT <span></span></div><div class="play-result" id="play-result" aria-live="polite">Hello, friend!</div>
+            <p class="hint">The value of <code>name</code> is inserted into the greeting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="website-lab" id="website-lab">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow"><span class="number">08</span> BUILD YOUR FIRST WEBSITE</div>
+          <h2>Create a page, <em>one file at a time.</em></h2>
+          <p>Follow these beginner steps in VS Code, then edit HTML and CSS below and run a safe preview. You can learn JavaScript after the page structure makes sense.</p>
+        </div>
+        <div class="website-lab-grid">
+          <div class="file-guide">
+            <h3>Make your first project folder</h3>
+            <ol>
+              <li><b>Open VS Code.</b><span>Choose <em>File → Open Folder</em> and create or select a folder named <code>my-first-website</code>.</span></li>
+              <li><b>Create three files.</b><span>In the Explorer sidebar, use <em>New File</em> to make <code>index.html</code>, <code>style.css</code>, and <code>script.js</code>.</span></li>
+              <li><b>Connect the files.</b><span>Your HTML file is the starting page. It links to the CSS for design and JavaScript for actions.</span></li>
+              <li><b>Save and view.</b><span>Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save. Open <code>index.html</code> in a browser, or use a preview extension such as Live Server.</span></li>
+            </ol>
+            <div class="file-tree" aria-label="Example project files"><b>my-first-website/</b><span>├─ index.html <i>page structure</i></span><span>├─ style.css <i>page appearance</i></span><span>└─ script.js <i>page behavior</i></span></div>
+            <details class="starter-files"><summary>Show the starter HTML file</summary><pre><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;My first website&lt;/title&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+  &lt;script src="script.js" defer&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello, world!&lt;/h1&gt;
+  &lt;p&gt;I made this page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></details>
+          </div>
+          <div class="website-practice">
+            <div class="practice-editor-head"><span class="green-dot"></span> EDIT THE EXAMPLE <small>HTML + CSS</small></div>
+            <label for="html-editor">index.html — page content</label>
+            <textarea id="html-editor" spellcheck="false" aria-label="Edit example HTML">&lt;h1&gt;My first website&lt;/h1&gt;
+&lt;p&gt;I am learning to code one step at a time.&lt;/p&gt;
+&lt;button&gt;Say hello&lt;/button&gt;</textarea>
+            <label for="css-editor">style.css — colors and layout</label>
+            <textarea id="css-editor" spellcheck="false" aria-label="Edit example CSS">body { font-family: Arial, sans-serif; padding: 24px; }
+h1 { color: rebeccapurple; }
+button { padding: 8px 12px; }</textarea>
+            <button type="button" class="run-site-button" id="run-site-preview">Run website preview <span>▶</span></button>
+            <div class="preview-label">YOUR PAGE PREVIEW <span>HTML + CSS</span></div>
+            <iframe id="site-preview" title="Preview of your beginner website" sandbox=""></iframe>
+            <p class="preview-help">Try changing the heading or color, then run it again. This preview renders HTML and CSS safely; the earlier greeting exercise runs JavaScript.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="code-helper-section" id="code-helper">
+      <div class="wrap helper-wrap">
+        <div class="section-heading"><div class="eyebrow"><span class="number">09</span> ASK FOR A HAND</div>
+          <h2>Meet Nova, your <em>coding helper.</em></h2>
+          <p>Ask a beginner question and get a helpful starting explanation. You don't need to know the right technical words.</p></div>
+        <div class="helper-notice"><b>About Nova:</b> This preview gives built-in beginner tips and step-by-step debugging suggestions. It is not connected to a live AI yet; a real AI tutor needs a secure server connection.</div>
+        <div class="helper-chat">
+          <div class="helper-messages" id="helper-messages" aria-live="polite">
+            <div class="helper-message helper-answer"><b>Nova</b><p>Hi! Tell me what you are learning or what went wrong. I can offer starter tips for variables, HTML, CSS, JavaScript, Python, and debugging. I will suggest a lesson and a small next step.</p></div>
+          </div>
+          <form id="helper-form" class="helper-form">
+            <label class="sr-only" for="helper-question">Ask a beginner coding question</label>
+            <input id="helper-question" type="text" maxlength="400" placeholder="For example: What does a variable do?" autocomplete="off" required>
+            <button type="submit">Ask <span>→</span></button>
+          </form>
+          <p class="helper-privacy">Your question stays in this page preview. Don't enter passwords, API keys, or other private information.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="reading">
+      <div class="reading-heading"><div class="section-heading"><div class="eyebrow"><span class="number">07</span> THE READING ROOM</div>
+        <h2>Start with a short <em>read.</em></h2><p>Three friendly first lessons. Pick one, take your time, and come back whenever you're ready.</p></div>
+        <div class="read-count"><b>03</b><br>BEGINNER<br>READS</div></div>
+      <div class="reading-grid">
+        <a class="read-card" href="#lesson-variables"><div class="read-art variables-art"><div class="orb"></div><div class="art-label">name <span>=</span> "Mia"</div><b>✦</b></div><div class="read-content"><small><i>01</i> · 3 MIN READ</small><h3>Variables: labeled boxes for information</h3><p>Learn how code remembers a word, a number, or anything else you want to use again.</p><strong>Read this lesson →</strong></div></a>
+        <a class="read-card" href="#lesson-functions"><div class="read-art functions-art"><div class="function-visual"><small>DO THIS</small><b>Say hello</b><i>↗</i></div></div><div class="read-content"><small><i>02</i> · 4 MIN READ</small><h3>Functions: reusable sets of steps</h3><p>See how to group instructions together and ask your code to use them again.</p><strong>Read this lesson →</strong></div></a>
+        <a class="read-card" href="#lesson-debugging"><div class="read-art debug-art"><div class="debug-visual"><div>● ● ●</div><span></span><span></span><span></span><b>✓</b></div></div><div class="read-content"><small><i>03</i> · 4 MIN READ</small><h3>Debugging: learning from mistakes</h3><p>Errors aren't a verdict. Learn a calm, practical way to find and fix what went wrong.</p><strong>Read this lesson →</strong></div></a>
+      </div>
+    </section>
+
+    <section class="lesson-section">
+      <div class="wrap lesson-layout">
+        <div class="lesson-intro"><div class="eyebrow"><span class="number">READ & UNDERSTAND</span></div><h2>Small ideas.<br><em>Real understanding.</em></h2><p>Short reads to get you started. Each concept comes with an everyday comparison and a tiny code example.</p><a class="text-link" href="#reading">Back to the reading room ↑</a></div>
+        <div class="lesson-list">
+          <article class="lesson" id="lesson-variables"><div class="lesson-number">01</div><div class="lesson-copy"><small>THE BASICS · 3 MIN</small><h3>A variable is a labeled box.</h3><p>Imagine a box with a label. You put something inside, then use the label to find it later. A variable works a lot like that: it gives information a name.</p><p>In this example, <code>let</code> creates a variable. <code>favoriteColor</code> is its label, and the equals sign stores the text <code>"blue"</code> in it. The quotation marks tell JavaScript that blue is text, not another instruction.</p><div class="lesson-example"><code><b class="purple">let</b> favoriteColor = <b class="green">"blue"</b>;</code><p>↳ A box named <code>favoriteColor</code> holds the word <code>"blue"</code>.</p></div><p>Later, you can use <code>favoriteColor</code> by name instead of typing the value again. Variables can hold text, numbers, and other kinds of information. Use <code>const</code> when you don't plan to replace a value; use <code>let</code> when it may change.</p><p class="takeaway"><b>Remember:</b> A variable is a name you can use to store and find a value.</p></div><div class="lesson-visual variable-visual"><span>favoriteColor</span><b>"blue"</b><small>LABELLED BOX</small></div></article>
+          <article class="lesson" id="lesson-functions"><div class="lesson-number">02</div><div class="lesson-copy"><small>THE BASICS · 4 MIN</small><h3>A function is a reusable recipe.</h3><p>Writing a recipe once saves time if you make the same snack every day. A function groups instructions under a name so you can run those steps whenever you need them.</p><p>Defining a function is like writing the recipe down: the computer learns the steps, but it does not do them yet. In this example, the function is named <code>sayHello</code>, and the instructions inside its curly braces print a greeting.</p><div class="lesson-example"><code><b class="purple">function</b> sayHello() { console.log(<b class="green">"Hello!"</b>); }<br>sayHello();</code><p>↳ The last line calls the function. The parentheses tell JavaScript to run its steps.</p></div><p>You can call the same function again whenever you want that greeting. Functions can also accept information and use it in their steps, which is helpful when you want a reusable recipe with different ingredients.</p><p class="takeaway"><b>Remember:</b> A function is a named group of steps you can reuse.</p></div><div class="lesson-visual function-lesson"><div><small>RECIPE</small><b>sayHello</b><span></span><span></span><span></span></div><small>REUSABLE STEPS</small></div></article>
+          <article class="lesson" id="lesson-debugging"><div class="lesson-number">03</div><div class="lesson-copy"><small>THE BASICS · 4 MIN</small><h3>Debugging is being a code detective.</h3><p>A bug stops your code behaving as expected. Debugging means looking for clues, checking one thing at a time, and testing a fix. Even experienced developers do it every day.</p><p>Start by reading the error message slowly. It may point to a line or describe what the computer could not do. Compare what you expected with what actually happened, then make one small change and run the code again.</p><div class="lesson-example"><code><b class="comment">// Read the message → check the line → try a fix</b></code><p>↳ An error message is a clue, not a judgment.</p></div><p>Some mistakes stop the program from running; others let it run but produce the wrong result. Both are useful clues. If you are unsure, simplify the example until you can test one idea at a time.</p><p class="takeaway"><b>Remember:</b> Change one thing, run the code, and notice what happened.</p></div><div class="lesson-visual debug-lesson"><div>⌕</div><b>✓</b><small>NOTICE · TEST · LEARN</small></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap path-section">
+      <div class="path-card"><div><div class="eyebrow"><span class="number">YOUR NEXT STEP</span></div><h2>Build your learning <em>path.</em></h2><p>You don't have to do it all today. Start with one idea and mark it off when you've tried it.</p><div class="progress-track"><span id="progress-fill"></span></div><div class="progress-caption"><span id="progress-count">0 of 3 steps complete</span><span id="progress-percent">0%</span></div></div>
+        <div class="checklist">
+          <label><input type="checkbox" class="path-check"><span class="checkmark">✓</span><span><b>Read one short lesson</b><small>Variables, functions, or debugging</small></span><i>↗</i></label>
+          <label><input type="checkbox" class="path-check"><span class="checkmark">✓</span><span><b>Try the tiny experiment</b><small>Change the name and run the code</small></span><i>↗</i></label>
+          <label><input type="checkbox" class="path-check"><span class="checkmark">✓</span><span><b>Explain one idea in your own words</b><small>Talking it through helps it stick</small></span><i>↗</i></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing wrap"><div>✳</div><small>EVERY EXPERT WAS ONCE A BEGINNER</small><h2>Your next line of code<br>starts <em>whenever you do.</em></h2><a class="button" href="#start">Take another look around <b>↑</b></a></section>
+  </main>
+  <dialog class="interest-dialog" id="interest-dialog" aria-labelledby="interest-title">
+    <div class="dialog-top"><span class="eyebrow"><span class="number">WELCOME TO NOVACLOUD CODE</span></span><button class="interest-close dialog-close" type="button" aria-label="Close interest picker">×</button></div>
+    <div id="quiz-welcome">
+      <h2 id="interest-title">Find a tech path that feels right for you.</h2>
+      <p class="interest-intro">Not sure where to start? Take a short quiz about what you enjoy. No coding experience needed, and there are no wrong answers.</p>
+      <div class="welcome-points"><span>3 quick questions</span><span>About 1 minute</span><span>Personalized beginner course</span></div>
+      <div class="interest-actions"><button type="button" class="interest-submit" id="quiz-start">Take the interest quiz <span>→</span></button><button type="button" class="interest-skip interest-bubble" id="career-browse">Not sure yet? Explore all paths</button></div>
+    </div>
+    <div class="quiz-flow" id="quiz-flow" hidden>
+      <div class="quiz-progress"><span id="quiz-progress-fill"></span></div>
+      <p class="quiz-count" id="quiz-count">QUESTION 1 OF 3</p>
+      <h2 id="quiz-question"></h2>
+      <p class="interest-intro">Choose the answer that sounds most interesting to you.</p>
+      <div class="quiz-options" id="quiz-options" role="group" aria-labelledby="quiz-question"></div>
+      <div class="quiz-actions"><button type="button" class="interest-skip" id="quiz-back" hidden>← Back</button><button type="button" class="interest-submit" id="quiz-next" disabled>Next question <span>→</span></button></div>
+      <button type="button" class="ask-nova-context" id="quiz-ask-nova">Need help with this question? Ask Nova</button>
+    </div>
+    <div class="quiz-result" id="quiz-result" hidden>
+      <span class="career-label">YOUR STARTING DIRECTION</span>
+      <h2 id="quiz-result-title"></h2>
+      <p class="interest-intro" id="quiz-result-description"></p>
+      <div class="quiz-result-roles"><b>Related roles to explore</b><p id="quiz-result-roles"></p></div>
+      <button type="button" class="interest-submit" id="quiz-course-start">Show my ordered beginner course <span>→</span></button>
+      <button type="button" class="interest-skip" id="quiz-retake">Retake the quiz</button>
+    </div>
+  </dialog>
+  <dialog class="basics-dialog" id="basics-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top"><span class="eyebrow"><span class="number" id="dialog-category">A BEGINNER GUIDE</span></span><button class="dialog-close" type="button" aria-label="Close visual lesson">×</button></div>
+    <h2 id="dialog-title"></h2>
+    <p class="dialog-intro" id="dialog-intro"></p>
+    <div class="dialog-reading" id="dialog-reading"></div>
+    <div class="dialog-visual" id="dialog-visual" role="img"></div>
+    <div class="dialog-example"><span>READ THE CODE</span><pre><code id="dialog-code"></code></pre></div>
+    <h3>What is happening?</h3>
+    <ol class="dialog-steps" id="dialog-steps"></ol>
+    <p class="dialog-takeaway" id="dialog-takeaway"></p>
+    <div class="dialog-practice"><b>Try it yourself</b><p id="dialog-practice"></p></div>
+    <section class="lesson-exercise" aria-labelledby="lesson-question">
+      <h3>Check your understanding</h3>
+      <p id="lesson-question"></p>
+      <div class="lesson-answers" id="lesson-answers" role="group" aria-labelledby="lesson-question"></div>
+      <p class="exercise-feedback" id="answer-feedback" aria-live="polite"></p>
+    </section>
+    <section class="code-exercise" aria-labelledby="code-exercise-title">
+      <h3 id="code-exercise-title">Build or type the code</h3>
+      <p class="code-exercise-instructions" id="code-exercise-instructions">Drag the code blocks into the answer area—or tap each block on a phone. You can also type the code yourself.</p>
+      <div class="code-drag-layout">
+        <div><span class="code-area-label">CODE BLOCKS</span><div class="code-bank" id="code-bank"></div></div>
+        <div><span class="code-area-label">YOUR ANSWER</span><div class="code-dropzone" id="code-dropzone" tabindex="0" role="list" aria-label="Your code answer. Drop or tap code blocks here."></div></div>
+      </div>
+      <label class="typed-code-label" for="typed-code">Or type the code here</label>
+      <textarea id="typed-code" rows="2" spellcheck="false" placeholder="Type your answer…"></textarea>
+      <div class="code-exercise-actions"><button type="button" class="code-check-button" id="check-code-answer">Check my answer</button><button type="button" class="code-clear-button" id="clear-code-answer">Clear</button></div>
+      <p class="exercise-feedback" id="code-feedback" aria-live="polite">Your code is checked as text; this lesson will not run code you type.</p>
+    </section>
+    <button type="button" class="ask-nova-context" id="dialog-ask-nova">Ask Nova to explain this lesson</button>
+    <div class="dialog-course-nav"><span id="dialog-course-position"></span><button type="button" id="dialog-next-course">Continue to next lesson →</button></div>
+  </dialog>
+  <div class="nova-widget">
+    <button type="button" class="nova-launch" id="nova-launch" aria-expanded="false" aria-controls="nova-panel"><span>✦</span> Ask Nova</button>
+    <aside class="nova-panel" id="nova-panel" aria-label="Nova coding helper" hidden>
+      <div class="nova-panel-head"><div><span class="nova-avatar">N</span><span><b>Nova</b><small>Beginner code helper</small></span></div><button type="button" class="nova-close" id="nova-close" aria-label="Close Nova">×</button></div>
+      <div class="nova-chat-messages" id="nova-chat-messages" aria-live="polite">
+        <div class="helper-message helper-answer"><b>Nova</b><p>Ask me about the lesson you're reading, a code example, or a problem you want to understand.</p></div>
+      </div>
+      <form class="nova-chat-form" id="nova-chat-form"><label class="sr-only" for="nova-chat-input">Ask Nova a coding question</label><input id="nova-chat-input" maxlength="400" placeholder="Ask a coding question…" autocomplete="off" required><button type="submit" aria-label="Send question to Nova">➤</button></form>
+      <p class="nova-disclaimer">Built-in tips in this preview—not a live AI. Don't share passwords or private keys.</p>
+    </aside>
+  </div>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-icon">{ }</span>nova<span>cloud</span><i>.code</i></a><p>Made for curious minds. Start anywhere.</p><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
